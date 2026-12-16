@@ -46,7 +46,7 @@ AUTO_UPDATE="1"
 HIDEPID=0
 STEALTH=0
 AUDIT=0
-RAW_BASE="${SPECTER_RAW_BASE:-https://raw.githubusercontent.com/infosec-gr/system-logs-linux/main}"
+RAW_BASE="${SPECTER_RAW_BASE:-https://raw.githubusercontent.com/infosec-gr/specter-agent/main}"
 
 usage() {
   cat <<'EOS'
