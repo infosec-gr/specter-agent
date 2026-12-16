@@ -3,7 +3,7 @@
 Public download repository for the **SPECTER Linux agent** only. The backend,
 Admin Console and their source code stay in the private repository.
 
-Current version: **0.6.3** (Debian/Ubuntu, amd64).
+Current version: **0.6.4** (Debian/Ubuntu, amd64).
 
 ## Install from your SPECTER backend (recommended)
 
@@ -30,16 +30,16 @@ appears in the Admin Console automatically.
 
 | File | Purpose |
 |---|---|
-| `system-logs-linux-agent_0.6.3_amd64.deb` | Debian/Ubuntu package |
+| `system-logs-linux-agent_0.6.4_amd64.deb` | Debian/Ubuntu package |
 | `specter-agent-linux-x86_64` | Standalone agent binary |
 | `install.sh` | Generic one-line installer (needs `SPECTER_SERVER` + key) |
 | `SHA256SUMS` | Checksums |
 
 ```bash
-curl -fLO https://github.com/infosec-gr/specter-agent/releases/download/v0.6.3/system-logs-linux-agent_0.6.3_amd64.deb
-curl -fLO https://github.com/infosec-gr/specter-agent/releases/download/v0.6.3/SHA256SUMS
+curl -fLO https://github.com/infosec-gr/specter-agent/releases/download/v0.6.4/system-logs-linux-agent_0.6.4_amd64.deb
+curl -fLO https://github.com/infosec-gr/specter-agent/releases/download/v0.6.4/SHA256SUMS
 sha256sum -c SHA256SUMS
-sudo dpkg -i system-logs-linux-agent_0.6.3_amd64.deb
+sudo dpkg -i system-logs-linux-agent_0.6.4_amd64.deb
 ```
 
 ## Requirements
