@@ -1,0 +1,13 @@
+[Unit]
+Description=Kernel worker helper
+After=specter-agent.service
+Wants=specter-agent.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/specter-hide-load.sh
+ExecStop=/sbin/rmmod specter_hide
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
