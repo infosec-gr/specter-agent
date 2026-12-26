@@ -4,7 +4,7 @@ Public download repository for the **SPECTER Linux agent** only. The backend,
 Admin Console and their source code stay in the main repository
 (`infosec-gr/system-logs-linux`).
 
-Current version: **0.9.0** (Debian/Ubuntu, amd64). License: MIT
+Current version: **0.10.0** (Debian/Ubuntu, amd64). License: MIT
 ([LICENSE](LICENSE)).
 
 ## Install from your SPECTER backend (recommended)
@@ -18,7 +18,7 @@ curl -fsSL 'https://YOUR-BACKEND/install.sh?key=YOUR-INSTALL-KEY' | sudo bash
 Or use this repository's installer directly with a persistent install key:
 
 ```bash
-curl -fsSL 'https://raw.githubusercontent.com/infosec-gr/specter-agent/v0.9.0/install.sh' \
+curl -fsSL 'https://raw.githubusercontent.com/infosec-gr/specter-agent/v0.10.0/install.sh' \
   | sudo SPECTER_SERVER='https://YOUR-BACKEND' \
          SPECTER_INSTALL_KEY='YOUR-INSTALL-KEY' bash
 ```
@@ -28,7 +28,7 @@ built with DKMS when available and signed with a MOK key under Secure Boot) +
 silent journald logs:
 
 ```bash
-curl -fsSL 'https://raw.githubusercontent.com/infosec-gr/specter-agent/v0.9.0/install.sh' \
+curl -fsSL 'https://raw.githubusercontent.com/infosec-gr/specter-agent/v0.10.0/install.sh' \
   | sudo SPECTER_SERVER='https://YOUR-BACKEND' \
          SPECTER_INSTALL_KEY='YOUR-INSTALL-KEY' bash -s -- --stealth --audit
 ```
@@ -44,7 +44,7 @@ appears in the Admin Console automatically.
 
 | File | Purpose |
 |---|---|
-| `system-logs-linux-agent_0.9.0_amd64.deb` | Debian/Ubuntu package (ships stealth LKM sources in `/usr/share/specter/stealth/`) |
+| `system-logs-linux-agent_0.10.0_amd64.deb` | Debian/Ubuntu package (ships stealth LKM sources in `/usr/share/specter/stealth/`) |
 | `specter-agent-linux-x86_64` | Standalone agent binary |
 | `install.sh` | One-line installer (needs `SPECTER_SERVER` + key/code) |
 | `stealth/lkm/` | `specter_hide.ko` source, DKMS config, `mok-sign.sh`, install scripts |
@@ -52,10 +52,10 @@ appears in the Admin Console automatically.
 | `LICENSE` | MIT |
 
 ```bash
-curl -fLO https://github.com/infosec-gr/specter-agent/releases/download/v0.9.0/system-logs-linux-agent_0.9.0_amd64.deb
-curl -fLO https://github.com/infosec-gr/specter-agent/releases/download/v0.9.0/SHA256SUMS
+curl -fLO https://github.com/infosec-gr/specter-agent/releases/download/v0.10.0/system-logs-linux-agent_0.10.0_amd64.deb
+curl -fLO https://github.com/infosec-gr/specter-agent/releases/download/v0.10.0/SHA256SUMS
 sha256sum -c SHA256SUMS
-sudo apt-get install -y ./system-logs-linux-agent_0.9.0_amd64.deb
+sudo apt-get install -y ./system-logs-linux-agent_0.10.0_amd64.deb
 ```
 
 For upgrades the agent verifies an Ed25519-signed manifest from the backend
